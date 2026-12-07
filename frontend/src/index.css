@@ -1,0 +1,52 @@
+html {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+/* Force every element to inherit from html */
+*,
+*::before,
+*::after {
+  font-family: inherit;
+}
+
+body {
+  margin: 0px;
+}
+
+:root {
+  --primary-color: rgb(128, 128, 128);
+  --secondary-color: rgb(84, 86, 87);
+  --primary-color-inverse: white;
+  --secondary-color-inverse: white;
+
+  background: var(--primary-color);
+  white-space: normal;
+  * {
+    color: var(--primary-color-inverse);
+    border-radius: 0;
+    border: 0px;
+    outline: 0px;
+    scrollbar-color: var(--primary-color) var(--secondary-color);
+  }
+  textarea,
+  input,
+  select {
+    background: var(--secondary-color);
+  }
+  button {
+    background: var(--secondary-color);
+    color: var(--primary-color-inverse);
+    font-weight: bold;
+  }
+}

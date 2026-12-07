@@ -1,0 +1,50 @@
+.chat {
+  display: flex;
+  flex-direction: column;
+  width: auto;
+  max-width: 100%;
+  max-height: 100%;
+  overflow-y: scroll;
+  padding: 1rem;
+  box-sizing: border-box;
+  flex: 1;
+  background: rgb(54, 47, 48);
+  scroll-snap-type: y proximity;
+  > *:last-child {
+    scroll-snap-align: end;
+  }
+  .msg {
+    background-color: rgb(77, 77, 77);
+    color: white;
+    padding: 0.5rem;
+    margin-top: 0.25rem;
+    .role {
+      font-size: small;
+      font-weight: bolder;
+      opacity: 0.5;
+      span {
+        font: inherit x-small lighter;
+      }
+    }
+    .reasoning-content {
+      font-size: small;
+      opacity: 0.4;
+    }
+    .content {
+      font-size: medium;
+    }
+  }
+}
+
+.msgbox {
+  display: flex;
+  textarea {
+    field-sizing: content;
+    resize: none;
+    width: auto;
+    line-height: 1rem;
+    flex-grow: 1;
+    font-size: medium;
+    padding: 0.5rem;
+  }
+}

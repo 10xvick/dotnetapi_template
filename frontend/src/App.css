@@ -1,0 +1,45 @@
+/* 1. Global Setup */
+html,
+body {
+  height: 100%; /* Use 100% instead of 100vh to avoid mobile browser address bar bugs */
+  box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+/* 2. The ONLY layout engine you need */
+#root {
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* Fills the body */
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  align-items: stretch;
+  header {
+    height: 50px;
+    background: rgb(61, 41, 41);
+    padding: 0.25rem;
+  }
+  footer {
+    height: 50px;
+    background: rgb(75, 44, 75);
+    padding: 0.25rem;
+  }
+  main {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(47, 66, 47);
+    padding: 0.25rem;
+    flex: 1;
+    overflow: hidden;
+  }
+}
