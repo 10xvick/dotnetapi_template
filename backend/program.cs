@@ -21,7 +21,7 @@ else app.UseHttpsRedirection();
 
 app.UseExceptionHandler();
 
-app.MapGet("", ()=>"hello world!");
+app.MapGet("/health", ()=>"hello world!");
 app.MapControllers();
 
 app.Run();
